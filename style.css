@@ -282,23 +282,23 @@ h1 {
   background: var(--accent-soft);
   box-shadow: 0 30px 60px -38px rgba(20, 23, 28, 0.55);
 }
-.hero-photo::after {
-  content: "";
-  position: absolute;
-  inset: auto auto -10px -10px;
-  width: 56%;
-  height: 56%;
-  border-left: 2px solid var(--accent);
-  border-bottom: 2px solid var(--accent);
-  border-radius: 0 0 0 var(--radius);
-  z-index: -1;
-}
+.hero-photo img { position: relative; z-index: 1; }
 .hero-photo figcaption {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   margin-top: 14px;
   font-family: var(--mono);
   font-size: 0.68rem;
   letter-spacing: 0.06em;
   color: var(--muted);
+}
+.hero-photo figcaption::before {
+  content: "";
+  width: 26px;
+  height: 1px;
+  background: var(--accent);
+  flex: none;
 }
 
 /* ---------- sections ---------- */
